@@ -21,3 +21,11 @@ The easiest way to register an address is to use a DApp browser like MetaMask or
 
 Once a vote has started, you'll be airdropped VOTE-X tokens, where X is the GIP number, to all your registered addresses. In order to vote
 simply send those tokens to the provided address for the choice you'd like to make.
+
+There are two ways to send the tokens. 
+
+1. If you have a connected wallet (DApp browser), simply click the `Cast Vote` button and it will help you send your tokens via your connected wallet. 
+1. If you aren't using a connected wallet, you'll have to send the VOTE-X tokens manually. To do that, add the VOTE-X contract address which you'll find on the vote card. Then send the tokens to the address listed under the vote choices. 
+
+By sending your tokens, you are placing your vote. That's it!
+
