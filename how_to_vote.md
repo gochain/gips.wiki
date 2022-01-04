@@ -15,7 +15,7 @@ If you see a proposal that is open for registration and you are interested in vo
 Then you'll be able to add any addresses you own. The amount of voting tokens you'll receive will be the exact amount of GO
 you have at those addresses at the start time. 1 GO = 1 VOTE-X token.
 
-The easiest way to register an address is to use a DApp browser like MetaMask or Trust Wallet and click "Import from Metamask". Otherwise you can use `eth_sign` to sign "I love GoChain!" and paste in the signed message. This proves that you own the address. 
+The easiest way to register an address is to use MetaMask or another DApp browser and click "Import from Metamask". Otherwise you can use `eth_sign` to sign "I love GoChain!" and paste in the signed message. This proves that you own the address. 
 
 ## Voting
 
@@ -28,4 +28,3 @@ There are two ways to send the tokens.
 1. If you aren't using a connected wallet, you'll have to send the VOTE-X tokens manually. To do that, add the VOTE-X contract address which you'll find on the vote card. Then send the tokens to the address listed under the vote choices. 
 
 By sending your tokens, you are placing your vote. That's it!
-
